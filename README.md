@@ -1,0 +1,14 @@
+# Mitmora 插件仓库
+
+这是 [Mitmora](https://github.com/nomukii/Mitmora) 的官方插件索引。应用可读取 [index.json](https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/index.json)。
+
+| 插件 | 安装包 |
+| --- | --- |
+| Sunset Dark Theme | [下载](packages/theme-sunset-1.0.0.mitmora-plugin?raw=true) |
+| 日本語言語パック | [下载](packages/locale-ja-1.0.0.mitmora-plugin?raw=true) |
+
+插件含校验值，源码在 source 目录。可从应用的「插件」页导入安装包。
+
+## 发布插件
+
+在 Mitmora 源码仓库运行 `mitmora plugin pack <源码目录> <安装包路径>`。将包放入 packages，在 index.json 中填写插件 ID、版本、API 兼容范围、下载 URL 与 SHA256。升级时使用新的版本文件名。

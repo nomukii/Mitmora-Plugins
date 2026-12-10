@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "name": "Mitmora 官方插件仓库",
+  "plugins": [
+    {
+      "id": "com.example.theme.sunset",
+      "name": "Sunset Dark Theme",
+      "version": "1.0.0",
+      "description": "Warm sunset dark theme token pack resource plugin.",
+      "apiVersion": "^1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/theme-sunset-1.0.0.mitmora-plugin",
+      "sha256": "3a807bdb0e1c228f2f1ae32b4ceab0ccd8deee7abde7040b5f781eeab400bc06"
+    },
+    {
+      "id": "com.example.locale.ja",
+      "name": "日本語言語パック",
+      "version": "1.0.0",
+      "description": "Sample Japanese Fluent language pack resource plugin.",
+      "apiVersion": "^1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ja-1.0.0.mitmora-plugin",
+      "sha256": "58a6083985ee6c9edc9c269ed7627f21304682b0849421e0db1f80dee4ace1e6"
+    }
+  ]
+}
