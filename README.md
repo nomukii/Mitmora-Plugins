@@ -6,6 +6,13 @@
 | --- | --- |
 | Sunset Dark Theme | [下载](packages/theme-sunset-1.0.0.mitmora-plugin?raw=true) |
 | 日本語言語パック | [下载](packages/locale-ja-1.0.0.mitmora-plugin?raw=true) |
+| Token Decoder | [下载](packages/token-decoder-1.0.0.mitmora-plugin?raw=true) |
+| GraphQL | [下载](packages/graphql-1.0.0.mitmora-plugin?raw=true) |
+| Redacted HAR Export | [下载](packages/redact-export-1.0.0.mitmora-plugin?raw=true) |
+| Streams & LLM Viewer | [下载](packages/sse-viewer-1.0.0.mitmora-plugin?raw=true) |
+| Flow Comparison | [下载](packages/flow-compare-1.0.0.mitmora-plugin?raw=true) |
+
+以上五个脚本插件可在 Mitmora 1.0.2 或兼容的新版中使用。
 
 插件含校验值，源码在 source 目录。可从应用的「插件」页导入安装包。
 
