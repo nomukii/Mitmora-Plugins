@@ -19,6 +19,51 @@
       "apiVersion": "^1.0.0",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ja-1.0.0.mitmora-plugin",
       "sha256": "6839f9f2f930199d64db2769c3975f17c89fde6ec87b69ef08a2112faf5917d7"
+    },
+    {
+      "id": "com.mitmora.token-decoder",
+      "name": "Token Decoder",
+      "version": "1.0.0",
+      "description": "Finds JWTs and Basic credentials in a flow and decodes their claims, with expiry times.",
+      "apiVersion": "^1.1",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/token-decoder-1.0.0.mitmora-plugin",
+      "sha256": "31841f372d733f425b0e6cbd542a59f8a97a6a0109a82f055fa060a726e524bf"
+    },
+    {
+      "id": "com.mitmora.graphql",
+      "name": "GraphQL",
+      "version": "1.0.0",
+      "description": "Shows the operations, variables and errors of GraphQL requests, and highlights GraphQL documents.",
+      "apiVersion": "^1.1",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/graphql-1.0.0.mitmora-plugin",
+      "sha256": "c7ffcc818879e901def6a80c5559dd38f49d02dcfb6d37651584fdd028db1ab7"
+    },
+    {
+      "id": "com.mitmora.redact-export",
+      "name": "Redacted HAR Export",
+      "version": "1.0.0",
+      "description": "Exports the selected flows as HAR with credentials, cookies, tokens and secret fields removed, safe to attach to bug reports.",
+      "apiVersion": "^1.1",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/redact-export-1.0.0.mitmora-plugin",
+      "sha256": "341d4290dd8d9efaf73de3850e54713e60c2985a94e03609fa7162345a11a291"
+    },
+    {
+      "id": "com.mitmora.sse-viewer",
+      "name": "Streams & LLM Viewer",
+      "version": "1.0.0",
+      "description": "Lists Server-Sent Events and NDJSON streams event by event, and rebuilds OpenAI- and Anthropic-style LLM responses: reply text, tool calls and token usage.",
+      "apiVersion": "^1.1",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/sse-viewer-1.0.0.mitmora-plugin",
+      "sha256": "912c941247fd8c1008b417ff3a79d2561fe3339b8f4bf3560a89e02cd5717bfd"
+    },
+    {
+      "id": "com.mitmora.flow-compare",
+      "name": "Flow Comparison",
+      "version": "1.0.0",
+      "description": "Compare HTTP status, time and response size for selected flows.",
+      "apiVersion": "^1.1",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/flow-compare-1.0.0.mitmora-plugin",
+      "sha256": "03a3449611f00516820eb4646f44c2fc1ad2d7bf130637509e01dbb69fa73e31"
     }
   ]
 }
