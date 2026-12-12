@@ -23,38 +23,38 @@
     {
       "id": "com.mitmora.token-decoder",
       "name": "Token Decoder",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Finds JWTs and Basic credentials in a flow and decodes their claims, with expiry times.",
       "apiVersion": "^1.1",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/token-decoder-1.0.0.mitmora-plugin",
-      "sha256": "31841f372d733f425b0e6cbd542a59f8a97a6a0109a82f055fa060a726e524bf"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/token-decoder-1.0.1.mitmora-plugin",
+      "sha256": "e797d79733e14808cdefc996840346484f66adfe1a3af2e8916dd642a3839679"
     },
     {
       "id": "com.mitmora.graphql",
       "name": "GraphQL",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Shows the operations, variables and errors of GraphQL requests, and highlights GraphQL documents.",
       "apiVersion": "^1.1",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/graphql-1.0.0.mitmora-plugin",
-      "sha256": "c7ffcc818879e901def6a80c5559dd38f49d02dcfb6d37651584fdd028db1ab7"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/graphql-1.0.1.mitmora-plugin",
+      "sha256": "43227e478fad0779aaafdd1673d55d7220aceaa1131c1633ffa3ff919efd247e"
     },
     {
       "id": "com.mitmora.redact-export",
       "name": "Redacted HAR Export",
-      "version": "1.0.0",
-      "description": "Exports the selected flows as HAR with credentials, cookies, tokens and secret fields removed, safe to attach to bug reports.",
+      "version": "1.0.1",
+      "description": "Previews and exports HAR files with common sensitive fields masked and binary bodies omitted.",
       "apiVersion": "^1.1",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/redact-export-1.0.0.mitmora-plugin",
-      "sha256": "341d4290dd8d9efaf73de3850e54713e60c2985a94e03609fa7162345a11a291"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/redact-export-1.0.1.mitmora-plugin",
+      "sha256": "6cdce279dbbf9f4d8e3be33ad8e4ec483f3f5de5ac46656633aa357fa1e5b544"
     },
     {
       "id": "com.mitmora.sse-viewer",
       "name": "Streams & LLM Viewer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Lists Server-Sent Events and NDJSON streams event by event, and rebuilds OpenAI- and Anthropic-style LLM responses: reply text, tool calls and token usage.",
       "apiVersion": "^1.1",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/sse-viewer-1.0.0.mitmora-plugin",
-      "sha256": "912c941247fd8c1008b417ff3a79d2561fe3339b8f4bf3560a89e02cd5717bfd"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/sse-viewer-1.0.1.mitmora-plugin",
+      "sha256": "77589a894c614b5bc7b01baea54f7a3e0352f9dc512a6e2cf0629edbbeafd3b1"
     },
     {
       "id": "com.mitmora.flow-compare",
