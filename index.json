@@ -7,6 +7,13 @@
       "name": "Sunset Dark Theme",
       "version": "1.0.0",
       "description": "Warm sunset dark theme token pack resource plugin.",
+      "category": "Themes",
+      "tags": [
+        "theme",
+        "dark"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/theme-sunset",
       "apiVersion": "^1.0.0",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/theme-sunset-1.0.0.mitmora-plugin",
       "sha256": "49ffbd1c59257ddb80426edd9d935d4c2861639748a5a158659c0d6db0a05b1b"
@@ -16,6 +23,13 @@
       "name": "日本語言語パック",
       "version": "1.0.0",
       "description": "Sample Japanese Fluent language pack resource plugin.",
+      "category": "Languages",
+      "tags": [
+        "locale",
+        "japanese"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/locale-ja",
       "apiVersion": "^1.0.0",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ja-1.0.0.mitmora-plugin",
       "sha256": "6839f9f2f930199d64db2769c3975f17c89fde6ec87b69ef08a2112faf5917d7"
@@ -25,6 +39,16 @@
       "name": "Token Decoder",
       "version": "1.0.1",
       "description": "Finds JWTs and Basic credentials in a flow and decodes their claims, with expiry times.",
+      "category": "Inspect",
+      "tags": [
+        "jwt",
+        "auth"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/token-decoder",
+      "permissions": {
+        "flows": "read"
+      },
       "apiVersion": "^1.1",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/token-decoder-1.0.1.mitmora-plugin",
       "sha256": "e797d79733e14808cdefc996840346484f66adfe1a3af2e8916dd642a3839679"
@@ -34,6 +58,15 @@
       "name": "GraphQL",
       "version": "1.0.1",
       "description": "Shows the operations, variables and errors of GraphQL requests, and highlights GraphQL documents.",
+      "category": "Inspect",
+      "tags": [
+        "graphql"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/graphql",
+      "permissions": {
+        "flows": "read"
+      },
       "apiVersion": "^1.1",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/graphql-1.0.1.mitmora-plugin",
       "sha256": "43227e478fad0779aaafdd1673d55d7220aceaa1131c1633ffa3ff919efd247e"
@@ -43,6 +76,17 @@
       "name": "Redacted HAR Export",
       "version": "1.0.1",
       "description": "Previews and exports HAR files with common sensitive fields masked and binary bodies omitted.",
+      "category": "Export",
+      "tags": [
+        "har",
+        "privacy",
+        "mcp"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/redact-export",
+      "permissions": {
+        "flows": "read"
+      },
       "apiVersion": "^1.1",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/redact-export-1.0.1.mitmora-plugin",
       "sha256": "6cdce279dbbf9f4d8e3be33ad8e4ec483f3f5de5ac46656633aa357fa1e5b544"
@@ -52,6 +96,17 @@
       "name": "Streams & LLM Viewer",
       "version": "1.0.1",
       "description": "Lists Server-Sent Events and NDJSON streams event by event, and rebuilds OpenAI- and Anthropic-style LLM responses: reply text, tool calls and token usage.",
+      "category": "Inspect",
+      "tags": [
+        "sse",
+        "llm",
+        "streaming"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/sse-viewer",
+      "permissions": {
+        "flows": "read"
+      },
       "apiVersion": "^1.1",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/sse-viewer-1.0.1.mitmora-plugin",
       "sha256": "77589a894c614b5bc7b01baea54f7a3e0352f9dc512a6e2cf0629edbbeafd3b1"
@@ -61,9 +116,61 @@
       "name": "Flow Comparison",
       "version": "1.0.0",
       "description": "Compare HTTP status, time and response size for selected flows.",
+      "category": "Inspect",
+      "tags": [
+        "compare",
+        "performance"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/flow-compare",
+      "permissions": {
+        "flows": "read",
+        "storage": true
+      },
       "apiVersion": "^1.1",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/flow-compare-1.0.0.mitmora-plugin",
       "sha256": "03a3449611f00516820eb4646f44c2fc1ad2d7bf130637509e01dbb69fa73e31"
+    },
+    {
+      "id": "com.mitmora.code-export",
+      "name": "Code & Collection Export",
+      "version": "1.0.0",
+      "description": "Copies a request as code for 11 languages and libraries, and exports flows as Postman, Insomnia or .http collections.",
+      "category": "Export",
+      "tags": [
+        "codegen",
+        "postman",
+        "insomnia"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/code-export",
+      "permissions": {
+        "flows": "read"
+      },
+      "apiVersion": "^1.2",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/code-export-1.0.0.mitmora-plugin",
+      "sha256": "f12b3ab3d3d86583c8a673818bd2549e49363756b641ffd9228c29430f039393"
+    },
+    {
+      "id": "com.mitmora.cors-unblock",
+      "name": "CORS Unblocker",
+      "version": "1.0.0",
+      "description": "Lets local front-end pages call any API during development: answers CORS preflights and adds the allow headers browsers require.",
+      "category": "Rewrite",
+      "tags": [
+        "cors",
+        "frontend",
+        "development"
+      ],
+      "author": "Mitmora",
+      "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/cors-unblock",
+      "permissions": {
+        "flows": "write",
+        "storage": true
+      },
+      "apiVersion": "^1.2",
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/cors-unblock-1.0.0.mitmora-plugin",
+      "sha256": "463a01d7e4b9cae2e69d0d4dfd5994604a13ef29ab47d02c45d758e5cf2a1e4d"
     }
   ]
 }

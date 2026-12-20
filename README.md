@@ -11,8 +11,10 @@
 | Redacted HAR Export | [下载](packages/redact-export-1.0.1.mitmora-plugin?raw=true) |
 | Streams & LLM Viewer | [下载](packages/sse-viewer-1.0.1.mitmora-plugin?raw=true) |
 | Flow Comparison | [下载](packages/flow-compare-1.0.0.mitmora-plugin?raw=true) |
+| Code & Collection Export | [下载](packages/code-export-1.0.0.mitmora-plugin?raw=true) |
+| CORS Unblocker | [下载](packages/cors-unblock-1.0.0.mitmora-plugin?raw=true) |
 
-以上五个脚本插件可在 Mitmora 1.0.2 或兼容的新版中使用。
+Token Decoder、GraphQL、Redacted HAR Export、Streams & LLM Viewer 和 Flow Comparison 可在 Mitmora 1.0.2 或兼容的新版中使用；Code & Collection Export 和 CORS Unblocker 需要 Mitmora 1.3.0 或更新版本。
 
 插件含校验值，源码在 source 目录。可从应用的「插件」页导入安装包。
 
