@@ -1,13 +1,22 @@
 {
   "id": "com.mitmora.locale.ja",
   "name": "日本語言語パック",
-  "version": "1.0.0",
-  "author": "Mitmora Examples",
-  "description": "Sample Japanese Fluent language pack resource plugin.",
-  "compatibility": { "apiVersion": "^1.0.0" },
+  "version": "1.1.0",
+  "author": {
+    "name": "Mitmora",
+    "url": "https://github.com/nomukii/Mitmora"
+  },
+  "description": "Complete Japanese translation of the Mitmora interface.",
+  "compatibility": {
+    "apiVersion": "^1.0"
+  },
   "extensions": {
     "mitmora.locale": [
-      { "code": "ja", "name": "日本語", "resource": "locales/ja.ftl" }
+      {
+        "code": "ja",
+        "name": "日本語",
+        "resource": "locales/ja.ftl"
+      }
     ]
   }
 }
