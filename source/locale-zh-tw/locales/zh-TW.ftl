@@ -65,6 +65,7 @@ match-response-body = 響應正文
 match-method = 請求方法
 match-message = 訊息
 match-line = 第 { $line } 行
+# Shown by Mitmora up to 1.3.1.
 detail-preview-limit = 預覽僅顯示前 { $count } 行。搜尋覆蓋全部已保留文字。
 flows-clear-title = 清空全部 { $count } 條流量？
 flows-clear-hidden = 其中 { $count } 條未顯示在當前列表中。
@@ -206,6 +207,7 @@ settings-apply = 應用
 settings-one-per-line = 每行一條，清空後應用可移除全部
 settings-session = 僅本次執行有效
 settings-applied-unsaved = 設定已生效，但未能儲存，重啟後將丟失
+settings-partly-read = 部分已儲存的設定無法讀取，已恢復預設值。原檔案副本：{ $file }
 settings-invalid-port = 埠必須為 1 到 65535 的整數
 settings-search = 搜尋設定項…
 settings-cat-all = 全部設定
@@ -284,6 +286,7 @@ opt-intercept_active-title = 啟用攔截斷點
 opt-intercept_active-desc = 總開關，關閉後保留表示式但不掛起流量
 
 status-flows = 流量
+status-filtering = 正在背景篩選全部流量
 status-intercepted = 已攔截
 status-mcp-on = MCP 執行中
 status-mcp-off = MCP 未開啟
@@ -452,7 +455,7 @@ plugin-repo-empty = 尚未新增自定義倉庫
 plugin-repo-invalid = 請輸入以 https://、http:// 或 file:// 開頭的完整地址
 plugin-repo-duplicate = 這個地址已經在列表中
 
-# 系統整合（FR-SYS-001..005、FR-TLS-009）
+# 系統整合
 settings-system = 系統整合
 settings-system-desc = 系統代理、HTTPS 證書信任與區域網裝置
 toolbar-system-proxy = 系統代理
@@ -518,7 +521,7 @@ system-guide-title = 新手引導
 system-guide-desc = 重新檢視首次使用的設定步驟
 system-guide-open = 開啟新手引導
 
-# 首次使用引導（FR-UI-005）
+# 首次使用引導
 onboarding-title = 歡迎使用 Mitmora
 onboarding-subtitle = 三步完成設定，開始檢視 HTTP 與 HTTPS 流量
 onboarding-step-cert = 安裝並信任 HTTPS 證書
@@ -531,7 +534,7 @@ onboarding-proxy-addr = 代理地址
 onboarding-skip = 跳過
 onboarding-finish = 開始使用
 
-## Capture modes page (FR-MODE-007..009)
+## Capture modes page
 settings-capture = 抓包方式
 settings-capture-desc = 其他裝置透過 HTTP 代理或 WireGuard 接入，也可抓取本機指定程序
 capture-start = 啟動
@@ -691,6 +694,7 @@ edit-stale-file = 草稿已變更，未載入檔案。
 edit-stream = 正文只讀 · 流式傳輸或僅保留部分內容
 edit-decode = 正文只讀 · 無法讀取或解碼
 edit-size = 正文只讀 · 超過 4 MiB
+edit-external = 正文較長（{ $size }），不在此直接編輯：儲存到檔案，修改後再載入
 edit-raw = 原始 HTTP
 edit-raw-hex = 原始 HTTP · 十六進位制正文
 edit-templates = 模板
@@ -804,6 +808,10 @@ sessions-draft-saved = 草稿已儲存到會話庫
 groups-top = 置頂
 diff-clear = 清除對比基準
 sessions-favorite-imported = 已匯入收藏會話
+drop-ignored = 已忽略 { $count } 個拖入的檔案：Mitmora 和已安裝的外掛都打不開這種格式
+drop-one-plugin = 一次只能拖入一個外掛，僅安裝第一個
+plugin-file-invalid = 外掛傳回的檔案無效，無法儲存
+plugin-file-too-large = 外掛傳回的檔案過大，無法儲存
 plugin-install-busy = 當前外掛操作尚未完成，請稍後再試
 replay-failed = 重放失敗：{ $error }
 worker-stopped = 背景任務意外終止

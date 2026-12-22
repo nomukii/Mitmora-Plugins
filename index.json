@@ -12,7 +12,7 @@
         "theme",
         "dark"
       ],
-      "author": "Mitmora",
+      "author": "Mitmora Examples",
       "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/theme-sunset",
       "apiVersion": "^1.0.0",
       "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/theme-sunset-1.0.0.mitmora-plugin",
@@ -21,7 +21,7 @@
     {
       "id": "com.mitmora.locale.ja",
       "name": "日本語言語パック",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Complete Japanese translation of the Mitmora interface.",
       "category": "Languages",
       "tags": [
@@ -31,8 +31,8 @@
       "author": "Mitmora",
       "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/locale-ja",
       "apiVersion": "^1.0",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ja-1.1.0.mitmora-plugin",
-      "sha256": "c44694bc6a4f0ab46764092a949740ea23a8f9d92af863dab52eb5b787426c9d"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ja-1.1.1.mitmora-plugin",
+      "sha256": "9bad3cc43ae3f673e416f235778be87a04df69bc9b37c565339e964d006b3f43"
     },
     {
       "id": "com.mitmora.token-decoder",
@@ -74,7 +74,7 @@
     {
       "id": "com.mitmora.redact-export",
       "name": "Redacted HAR Export",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Previews and exports HAR files with common sensitive fields masked and binary bodies omitted.",
       "category": "Export",
       "tags": [
@@ -88,13 +88,13 @@
         "flows": "read"
       },
       "apiVersion": "^1.1",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/redact-export-1.0.1.mitmora-plugin",
-      "sha256": "6cdce279dbbf9f4d8e3be33ad8e4ec483f3f5de5ac46656633aa357fa1e5b544"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/redact-export-1.0.2.mitmora-plugin",
+      "sha256": "4f8c0a54c1f3233c2b3f2f1b4be8d4e21956e25a9cbb31457ef3e6d8eadcfa7d"
     },
     {
       "id": "com.mitmora.sse-viewer",
       "name": "Streams & LLM Viewer",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Lists Server-Sent Events and NDJSON streams event by event, and rebuilds OpenAI- and Anthropic-style LLM responses: reply text, tool calls and token usage.",
       "category": "Inspect",
       "tags": [
@@ -108,8 +108,8 @@
         "flows": "read"
       },
       "apiVersion": "^1.1",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/sse-viewer-1.0.1.mitmora-plugin",
-      "sha256": "77589a894c614b5bc7b01baea54f7a3e0352f9dc512a6e2cf0629edbbeafd3b1"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/sse-viewer-1.0.2.mitmora-plugin",
+      "sha256": "e783cb1cb6fa22603299d8cec81ab59f5183f41f31c1761a08c2a30ca437d022"
     },
     {
       "id": "com.mitmora.flow-compare",
@@ -134,7 +134,7 @@
     {
       "id": "com.mitmora.code-export",
       "name": "Code & Collection Export",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Copies a request as code for 11 languages and libraries, and exports flows as Postman, Insomnia or .http collections.",
       "category": "Export",
       "tags": [
@@ -148,13 +148,13 @@
         "flows": "read"
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/code-export-1.0.0.mitmora-plugin",
-      "sha256": "f12b3ab3d3d86583c8a673818bd2549e49363756b641ffd9228c29430f039393"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/code-export-1.0.1.mitmora-plugin",
+      "sha256": "aeba677719fae1fe49d03f34415285746e63ff794d746fdc49ead3d7b3c6382f"
     },
     {
       "id": "com.mitmora.cors-unblock",
       "name": "CORS Unblocker",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Lets local front-end pages call any API during development: answers CORS preflights and adds the allow headers browsers require.",
       "category": "Rewrite",
       "tags": [
@@ -169,8 +169,8 @@
         "storage": true
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/cors-unblock-1.0.0.mitmora-plugin",
-      "sha256": "463a01d7e4b9cae2e69d0d4dfd5994604a13ef29ab47d02c45d758e5cf2a1e4d"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/cors-unblock-1.0.1.mitmora-plugin",
+      "sha256": "dc5abcae671d8db401f6d748c3b548b01222366d14564eae4ceb22c38df4c33c"
     },
     {
       "id": "com.mitmora.mock-lab",
@@ -196,7 +196,7 @@
     {
       "id": "com.mitmora.openapi",
       "name": "OpenAPI & Type Generator",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Infers an API description from captured traffic: path parameters, query parameters and JSON schemas, exported as OpenAPI 3.1, TypeScript types or JSON Schema.",
       "category": "Export",
       "tags": [
@@ -211,13 +211,13 @@
         "flows": "read"
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/openapi-1.0.0.mitmora-plugin",
-      "sha256": "b38a91294f431b0666bbc106c542f315277d2a5319421db28fcaa270f125a36d"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/openapi-1.0.1.mitmora-plugin",
+      "sha256": "1d98d671610452a8d9fd264b19a265d63afe0c51ba4f0e1bb403efe8c6956921"
     },
     {
       "id": "com.mitmora.secret-scanner",
       "name": "Secret & Security Scanner",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Finds leaked keys, tokens, private keys and personal data in traffic, and flags weak cookies, risky CORS and credentials sent over plain HTTP. Values are shown masked.",
       "category": "Security",
       "tags": [
@@ -234,13 +234,13 @@
         "storage": true
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/secret-scanner-1.0.0.mitmora-plugin",
-      "sha256": "6ebfc2ae0d991b4156c379e879e9cc49ea79e79dd60670e286b38f2468dc97de"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/secret-scanner-1.0.1.mitmora-plugin",
+      "sha256": "ee7be3b55dd575e1a1f10f28e361b1c772ee4efe3323e056a22aaacd718c6961"
     },
     {
       "id": "com.mitmora.proto-decode",
       "name": "Protobuf & Binary Decoder",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Shows Protobuf (without a .proto), gRPC, gRPC-Web, MessagePack and CBOR bodies as readable JSON, searchable with ~b. Optional field names per field number.",
       "category": "Inspect",
       "tags": [
@@ -256,14 +256,14 @@
         "storage": true
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/proto-decode-1.0.0.mitmora-plugin",
-      "sha256": "e2473f26911fcefedf85e3a081012d6e4e3e562bb17bf69f2cfecbf044b42698"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/proto-decode-1.0.1.mitmora-plugin",
+      "sha256": "82bf772cb74396a069aa5c3fa3b8a7c3d00d95034951d05b0fb747e038daf860"
     },
     {
       "id": "com.mitmora.importers",
       "name": "Import from Other Tools",
-      "version": "1.0.0",
-      "description": "Opens Fiddler session archives (.saz), Charles JSON sessions (.chlsj), Postman and Insomnia collections and .http request files as flows.",
+      "version": "1.0.1",
+      "description": "Opens Fiddler session archives (.saz), Charles JSON sessions (.chlsj), Postman and Insomnia collections and .http request files as flows. Files can have up to 2 MiB.",
       "category": "Import",
       "tags": [
         "fiddler",
@@ -277,8 +277,8 @@
         "flows": "read"
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/importers-1.0.0.mitmora-plugin",
-      "sha256": "4eafe538575438f58de2c6a72de53ba348b81232476115e6f4887935949b56ba"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/importers-1.0.1.mitmora-plugin",
+      "sha256": "75a510f7cf34fe3a645e315377c379a8373c21b5ad00c59450f1fc784be3b0ea"
     },
     {
       "id": "com.mitmora.rpc-inspector",
@@ -304,7 +304,7 @@
     {
       "id": "com.mitmora.endpoint-profiler",
       "name": "Endpoint Profiler",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Groups traffic by endpoint (/users/42 and /users/7 count as /users/{id}) with call counts, error rates, P50/P95/P99 latency and size, and spots repeated N+1 bursts.",
       "category": "Inspect",
       "tags": [
@@ -319,13 +319,13 @@
         "flows": "read"
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/endpoint-profiler-1.0.0.mitmora-plugin",
-      "sha256": "ee584f2eb9a9c6904ac4dc56eb1f72a6cb80be702b98488b988b41e7bbc05e99"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/endpoint-profiler-1.0.1.mitmora-plugin",
+      "sha256": "e081d012be726d437a3d1bc9c2dd5d5f035c37e91bd462d6b2aa51aef3074fee"
     },
     {
       "id": "com.mitmora.auth-tracer",
       "name": "Auth Flow Tracer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Lines up the steps of a sign-in on one timeline: OAuth 2.0 / OIDC authorize, callback and token calls (PKCE, state, refresh), SAML requests and assertions, session cookies and 401 challenges, with warnings for risky choices.",
       "category": "Security",
       "tags": [
@@ -340,13 +340,13 @@
         "flows": "read"
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/auth-tracer-1.0.0.mitmora-plugin",
-      "sha256": "90abd908ac57e356adccacb272888e06e87e86f35b1aa470c60081ccfaa9b808"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/auth-tracer-1.0.1.mitmora-plugin",
+      "sha256": "9853fe9a81233526f74175cb44f64a801e4de619ac4ee9740245d0569bfd88c3"
     },
     {
       "id": "com.mitmora.alert-notifier",
       "name": "Traffic Alerts",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Watches traffic for server errors, failed or slow requests and keywords; marks matching requests, shows a desktop notification, and sends a digest to Feishu, DingTalk, WeCom or Slack on demand.",
       "category": "Inspect",
       "tags": [
@@ -365,13 +365,13 @@
         "fetchUserHosts": true
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/alert-notifier-1.0.0.mitmora-plugin",
-      "sha256": "de6575a88458e19bb758600af61b663cb5707ae05ac5f3ed1596cee4e2e311dc"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/alert-notifier-1.0.1.mitmora-plugin",
+      "sha256": "fdaac1e27dabc7ba15f73271da032a56d549f3e7073b5af8f502ddd205440925"
     },
     {
       "id": "com.mitmora.ai-prompts",
       "name": "AI Triage Prompts",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Ready-made MCP prompts and resources for AI assistants: triage recent errors, compare a failing request with a working one, review security and slow endpoints, summarize a session. Credentials are masked.",
       "category": "AI",
       "tags": [
@@ -385,8 +385,8 @@
         "flows": "read"
       },
       "apiVersion": "^1.2",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/ai-prompts-1.0.0.mitmora-plugin",
-      "sha256": "33dfa8ea4cba15f3af158cdbe7111bd299ea2a1467295c95c397f71a52d63486"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/ai-prompts-1.0.1.mitmora-plugin",
+      "sha256": "36427d2934829730fe9a9698e515f0cefeb15616cae2cf0ff6962984f43060a2"
     },
     {
       "id": "com.mitmora.themes",
@@ -408,7 +408,7 @@
     {
       "id": "com.mitmora.locale.ko",
       "name": "한국어 언어 팩",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Complete Korean translation of the Mitmora interface.",
       "category": "Languages",
       "tags": [
@@ -418,13 +418,13 @@
       "author": "Mitmora",
       "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/locale-ko",
       "apiVersion": "^1.0",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ko-1.0.0.mitmora-plugin",
-      "sha256": "2ec2967b061f007aa2dae524d35a447d518897e3abf43e1a755dc2bd72cc8758"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ko-1.0.1.mitmora-plugin",
+      "sha256": "6000519f506352721ebebdb1d24a9b2d289ffc5ad8ae6a67754d1a075e73ded0"
     },
     {
       "id": "com.mitmora.locale.zh-tw",
       "name": "繁體中文語言套件",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Complete Traditional Chinese (Taiwan) translation of the Mitmora interface.",
       "category": "Languages",
       "tags": [
@@ -434,8 +434,8 @@
       "author": "Mitmora",
       "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/locale-zh-tw",
       "apiVersion": "^1.0",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-zh-tw-1.0.0.mitmora-plugin",
-      "sha256": "7f0acc30768dd160afd6a4a3313d7451ad3b81a688b9936ee30f7be8f9333f59"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-zh-tw-1.0.1.mitmora-plugin",
+      "sha256": "6c8cd7abec7d9c15abe514570785f147f59ac0372721e230634f3718d95fa75b"
     }
   ]
 }

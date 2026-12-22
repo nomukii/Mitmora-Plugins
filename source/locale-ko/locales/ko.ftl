@@ -65,6 +65,7 @@ match-response-body = 응답 본문
 match-method = 메서드
 match-message = 메시지
 match-line = { $line }번째 줄
+# Shown by Mitmora up to 1.3.1.
 detail-preview-limit = 미리 보기에는 처음 { $count }줄만 표시됩니다. 검색은 보관된 텍스트 전체를 대상으로 합니다.
 flows-clear-title = 플로우 { $count }개를 모두 지울까요?
 flows-clear-hidden = 이 목록에 표시되지 않은 { $count }개를 포함합니다.
@@ -212,6 +213,7 @@ settings-apply = 적용
 settings-one-per-line = 한 줄에 하나씩. 모두 지우려면 비운 뒤 적용하세요.
 settings-session = 이번 세션만
 settings-applied-unsaved = 적용했지만 저장되지 않았습니다. 다시 시작하면 변경 사항이 사라집니다.
+settings-partly-read = 저장된 설정 일부를 읽을 수 없어 기본값으로 되돌렸습니다. 원본 파일 사본: { $file }
 settings-invalid-port = 1~65535 사이의 포트를 입력하세요
 settings-search = 설정 검색…
 settings-cat-all = 모든 설정
@@ -290,6 +292,7 @@ opt-intercept_active-title = 가로채기 사용
 opt-intercept_active-desc = 필터는 그대로 두고 일치하는 플로우의 일시 정지를 한 번에 켜고 끕니다
 
 status-flows = 플로우
+status-filtering = 백그라운드에서 모든 플로우를 필터링하는 중
 status-intercepted = 가로챔
 status-mcp-on = MCP 실행 중
 status-mcp-off = MCP 꺼짐
@@ -458,7 +461,7 @@ plugin-repo-empty = 사용자 지정 저장소가 없습니다
 plugin-repo-invalid = https://, http:// 또는 file://로 시작하는 전체 주소를 입력하세요
 plugin-repo-duplicate = 이미 목록에 있는 주소입니다
 
-# System integration (FR-SYS-001..005, FR-TLS-009)
+# System integration
 settings-system = 시스템
 settings-system-desc = 시스템 프록시, HTTPS 인증서 신뢰, 네트워크의 기기
 toolbar-system-proxy = 시스템 프록시
@@ -524,7 +527,7 @@ system-guide-title = 설정 안내
 system-guide-desc = 처음 실행할 때의 단계를 다시 살펴봅니다
 system-guide-open = 설정 안내 열기
 
-# First-run onboarding (FR-UI-005)
+# First-run onboarding
 onboarding-title = Mitmora에 오신 것을 환영합니다
 onboarding-subtitle = 세 단계만 거치면 HTTP와 HTTPS 트래픽을 살펴볼 수 있습니다
 onboarding-step-cert = HTTPS 인증서 설치 및 신뢰
@@ -537,7 +540,7 @@ onboarding-proxy-addr = 프록시 주소
 onboarding-skip = 건너뛰기
 onboarding-finish = 시작하기
 
-## Capture modes page (FR-MODE-007..009)
+## Capture modes page
 settings-capture = 캡처 모드
 settings-capture-desc = HTTP 프록시나 WireGuard로 다른 기기를 연결하거나, 선택한 로컬 앱을 캡처합니다
 capture-start = 시작
@@ -703,6 +706,7 @@ edit-stale-file = 초안이 바뀌어 파일을 불러오지 않았습니다.
 edit-stream = 본문 읽기 전용 · 스트리밍 또는 일부만 캡처됨
 edit-decode = 본문 읽기 전용 · 내용을 읽거나 디코딩할 수 없음
 edit-size = 본문 읽기 전용 · 4 MiB 초과
+edit-external = 본문이 길어({ $size }) 여기서 편집할 수 없습니다. 파일로 저장해 편집한 뒤 다시 불러오세요
 edit-raw = Raw HTTP
 edit-raw-hex = Raw HTTP · 16진수 본문
 edit-templates = 템플릿
@@ -816,6 +820,10 @@ sessions-draft-saved = 초안을 세션 라이브러리에 저장했습니다
 groups-top = 맨 위로 이동
 diff-clear = 기준 지우기
 sessions-favorite-imported = 즐겨찾기 세션을 가져왔습니다
+drop-ignored = 끌어다 놓은 파일 { $count }개를 무시했습니다. Mitmora나 플러그인이 열 수 없는 형식입니다
+drop-one-plugin = 플러그인은 한 번에 하나만 끌어다 놓을 수 있습니다. 첫 번째만 설치합니다
+plugin-file-invalid = 플러그인이 반환한 파일이 올바르지 않아 저장할 수 없습니다
+plugin-file-too-large = 플러그인이 반환한 파일이 너무 커서 저장할 수 없습니다
 plugin-install-busy = 다른 플러그인 작업이 아직 진행 중입니다
 replay-failed = 재전송 실패: { $error }
 worker-stopped = 백그라운드 작업이 중지되었습니다
