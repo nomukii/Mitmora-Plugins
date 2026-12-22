@@ -1,0 +1,36 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  # Plugins also change in the Mitmora repository, where nobody may think of publishing them.
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: nomukii/Mitmora
+          path: .mitmora
+          sparse-checkout: plugins/official
+          persist-credentials: false
+      - name: compare index, packages, sources and Mitmora
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          options=(--mitmora .mitmora)
+          if git cat-file -e "$BASE^{commit}" 2>/dev/null; then options+=(--base "$BASE"); fi
+          python3 check.py "${options[@]}"
