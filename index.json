@@ -5,8 +5,14 @@
     {
       "id": "com.mitmora.theme.sunset",
       "name": "Sunset Dark Theme",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Warm sunset dark theme token pack resource plugin.",
+      "translations": {
+        "zh-CN": {
+          "name": "日落深色主题",
+          "description": "暖色调的日落风格深色主题。"
+        }
+      },
       "category": "Themes",
       "tags": [
         "theme",
@@ -15,14 +21,28 @@
       "author": "Mitmora Examples",
       "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/theme-sunset",
       "apiVersion": "^1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/theme-sunset-1.0.0.mitmora-plugin",
-      "sha256": "49ffbd1c59257ddb80426edd9d935d4c2861639748a5a158659c0d6db0a05b1b"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/theme-sunset-1.0.1.mitmora-plugin",
+      "sha256": "734a9bb46cae16366bd4420aea216beb83f37ffd96f2d6d00093dda42d3daef6"
     },
     {
       "id": "com.mitmora.locale.ja",
       "name": "日本語言語パック",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "Complete Japanese translation of the Mitmora interface.",
+      "translations": {
+        "ja": {
+          "name": "日本語言語パック",
+          "description": "Mitmora の画面全体の日本語訳です。"
+        },
+        "zh-CN": {
+          "name": "日语语言包",
+          "description": "Mitmora 界面的完整日语翻译。"
+        },
+        "en": {
+          "name": "Japanese Language Pack",
+          "description": "Complete Japanese translation of the Mitmora interface."
+        }
+      },
       "category": "Languages",
       "tags": [
         "locale",
@@ -31,8 +51,8 @@
       "author": "Mitmora",
       "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/locale-ja",
       "apiVersion": "^1.0",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ja-1.1.1.mitmora-plugin",
-      "sha256": "9bad3cc43ae3f673e416f235778be87a04df69bc9b37c565339e964d006b3f43"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ja-1.1.2.mitmora-plugin",
+      "sha256": "7a2b69d2fca56d3405885588e59c00d9a37d085cb9d61bc24664c09c83cb93f3"
     },
     {
       "id": "com.mitmora.token-decoder",
@@ -136,6 +156,12 @@
       "name": "Code & Collection Export",
       "version": "1.0.1",
       "description": "Copies a request as code for 11 languages and libraries, and exports flows as Postman, Insomnia or .http collections.",
+      "translations": {
+        "zh-CN": {
+          "name": "代码与集合导出",
+          "description": "把请求复制为 11 种语言和库的代码，并把流量导出为 Postman、Insomnia 或 .http 集合。"
+        }
+      },
       "category": "Export",
       "tags": [
         "codegen",
@@ -156,6 +182,12 @@
       "name": "CORS Unblocker",
       "version": "1.0.1",
       "description": "Lets local front-end pages call any API during development: answers CORS preflights and adds the allow headers browsers require.",
+      "translations": {
+        "zh-CN": {
+          "name": "CORS 放行",
+          "description": "本地前端联调时放行跨域请求：自动应答 CORS 预检，并补上浏览器要求的允许头。"
+        }
+      },
       "category": "Rewrite",
       "tags": [
         "cors",
@@ -177,6 +209,12 @@
       "name": "Mock & Fault Lab",
       "version": "1.0.0",
       "description": "Answers matching requests with mock responses that can change from call to call: fail the first N calls, page through a sequence, or template values from the request.",
+      "translations": {
+        "zh-CN": {
+          "name": "Mock 与故障模拟",
+          "description": "用可随调用次数变化的模拟响应应答匹配的请求：前 N 次失败、按顺序翻页，或把请求里的值填进响应。"
+        }
+      },
       "category": "Rewrite",
       "tags": [
         "mock",
@@ -198,6 +236,12 @@
       "name": "OpenAPI & Type Generator",
       "version": "1.0.1",
       "description": "Infers an API description from captured traffic: path parameters, query parameters and JSON schemas, exported as OpenAPI 3.1, TypeScript types or JSON Schema.",
+      "translations": {
+        "zh-CN": {
+          "name": "OpenAPI 与类型生成",
+          "description": "从抓到的流量推断接口描述：路径参数、查询参数和 JSON 结构，导出为 OpenAPI 3.1、TypeScript 类型或 JSON Schema。"
+        }
+      },
       "category": "Export",
       "tags": [
         "openapi",
@@ -219,6 +263,12 @@
       "name": "Secret & Security Scanner",
       "version": "1.0.1",
       "description": "Finds leaked keys, tokens, private keys and personal data in traffic, and flags weak cookies, risky CORS and credentials sent over plain HTTP. Values are shown masked.",
+      "translations": {
+        "zh-CN": {
+          "name": "敏感信息扫描",
+          "description": "找出流量里泄露的密钥、令牌、私钥和个人信息，并标出不安全的 Cookie、过宽的 CORS 和明文 HTTP 传输的凭据；数值打码显示。"
+        }
+      },
       "category": "Security",
       "tags": [
         "secrets",
@@ -242,6 +292,12 @@
       "name": "Protobuf & Binary Decoder",
       "version": "1.0.1",
       "description": "Shows Protobuf (without a .proto), gRPC, gRPC-Web, MessagePack and CBOR bodies as readable JSON, searchable with ~b. Optional field names per field number.",
+      "translations": {
+        "zh-CN": {
+          "name": "Protobuf 与二进制解码",
+          "description": "把 Protobuf（无需 .proto）、gRPC、gRPC-Web、MessagePack 和 CBOR 正文显示为可读 JSON，并可用 ~b 搜索；可按字段号设置字段名。"
+        }
+      },
       "category": "Inspect",
       "tags": [
         "protobuf",
@@ -264,6 +320,12 @@
       "name": "Import from Other Tools",
       "version": "1.0.1",
       "description": "Opens Fiddler session archives (.saz), Charles JSON sessions (.chlsj), Postman and Insomnia collections and .http request files as flows. Files can have up to 2 MiB.",
+      "translations": {
+        "zh-CN": {
+          "name": "从其他工具导入",
+          "description": "把 Fiddler 会话包（.saz）、Charles JSON 会话（.chlsj）、Postman 和 Insomnia 集合以及 .http 请求文件打开为流量。单个文件最大 2 MiB。"
+        }
+      },
       "category": "Import",
       "tags": [
         "fiddler",
@@ -285,6 +347,12 @@
       "name": "MCP & JSON-RPC Inspector",
       "version": "1.0.0",
       "description": "Shows the JSON-RPC method of each request in the traffic table and explains MCP calls (tools, resources, prompts), plus model, token usage and reasoning of LLM API calls.",
+      "translations": {
+        "zh-CN": {
+          "name": "MCP 与 JSON-RPC 检视",
+          "description": "在流量表显示每个请求的 JSON-RPC 方法，解读 MCP 调用（工具、资源、提示词），以及大模型 API 调用的模型、token 用量和推理内容。"
+        }
+      },
       "category": "AI",
       "tags": [
         "mcp",
@@ -306,6 +374,12 @@
       "name": "Endpoint Profiler",
       "version": "1.0.1",
       "description": "Groups traffic by endpoint (/users/42 and /users/7 count as /users/{id}) with call counts, error rates, P50/P95/P99 latency and size, and spots repeated N+1 bursts.",
+      "translations": {
+        "zh-CN": {
+          "name": "接口性能看板",
+          "description": "按接口归并流量（/users/42 和 /users/7 记为 /users/{id}），统计调用次数、错误率、P50/P95/P99 耗时和大小，并找出短时间内的重复（N+1）请求。"
+        }
+      },
       "category": "Inspect",
       "tags": [
         "performance",
@@ -327,6 +401,12 @@
       "name": "Auth Flow Tracer",
       "version": "1.0.1",
       "description": "Lines up the steps of a sign-in on one timeline: OAuth 2.0 / OIDC authorize, callback and token calls (PKCE, state, refresh), SAML requests and assertions, session cookies and 401 challenges, with warnings for risky choices.",
+      "translations": {
+        "zh-CN": {
+          "name": "鉴权链路追踪",
+          "description": "把一次登录的各个步骤排在同一条时间线上：OAuth 2.0 / OIDC 的授权、回调和换取令牌（PKCE、state、刷新），SAML 请求与断言，会话 Cookie 和 401 质询，并提示有风险的做法。"
+        }
+      },
       "category": "Security",
       "tags": [
         "oauth",
@@ -348,6 +428,12 @@
       "name": "Traffic Alerts",
       "version": "1.0.1",
       "description": "Watches traffic for server errors, failed or slow requests and keywords; marks matching requests, shows a desktop notification, and sends a digest to Feishu, DingTalk, WeCom or Slack on demand.",
+      "translations": {
+        "zh-CN": {
+          "name": "流量告警",
+          "description": "监控流量中的服务端错误、失败或缓慢的请求和关键词；标记命中的请求、弹出桌面通知，并可把摘要发送到飞书、钉钉、企业微信或 Slack。"
+        }
+      },
       "category": "Inspect",
       "tags": [
         "alerts",
@@ -373,6 +459,12 @@
       "name": "AI Triage Prompts",
       "version": "1.0.1",
       "description": "Ready-made MCP prompts and resources for AI assistants: triage recent errors, compare a failing request with a working one, review security and slow endpoints, summarize a session. Credentials are masked.",
+      "translations": {
+        "zh-CN": {
+          "name": "AI 排障提示词",
+          "description": "为 AI 助手准备的 MCP 提示词和资源：排查最近的错误、对比失败与成功的请求、审查安全问题和慢接口、总结抓包会话；凭据会打码。"
+        }
+      },
       "category": "AI",
       "tags": [
         "mcp",
@@ -393,6 +485,12 @@
       "name": "Developer Themes",
       "version": "1.0.0",
       "description": "Eight popular editor color schemes for Mitmora: Catppuccin Mocha and Latte, Tokyo Night, Nord, Dracula, One Dark, Solarized Light and a high-contrast dark theme.",
+      "translations": {
+        "zh-CN": {
+          "name": "开发者主题包",
+          "description": "八款流行的编辑器配色：Catppuccin Mocha 与 Latte、Tokyo Night、Nord、Dracula、One Dark、Solarized Light，以及高对比度深色主题。"
+        }
+      },
       "category": "Themes",
       "tags": [
         "theme",
@@ -408,8 +506,22 @@
     {
       "id": "com.mitmora.locale.ko",
       "name": "한국어 언어 팩",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Complete Korean translation of the Mitmora interface.",
+      "translations": {
+        "ko": {
+          "name": "한국어 언어 팩",
+          "description": "Mitmora 화면 전체의 한국어 번역입니다."
+        },
+        "zh-CN": {
+          "name": "韩语语言包",
+          "description": "Mitmora 界面的完整韩语翻译。"
+        },
+        "en": {
+          "name": "Korean Language Pack",
+          "description": "Complete Korean translation of the Mitmora interface."
+        }
+      },
       "category": "Languages",
       "tags": [
         "locale",
@@ -418,14 +530,28 @@
       "author": "Mitmora",
       "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/locale-ko",
       "apiVersion": "^1.0",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ko-1.0.1.mitmora-plugin",
-      "sha256": "6000519f506352721ebebdb1d24a9b2d289ffc5ad8ae6a67754d1a075e73ded0"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-ko-1.0.2.mitmora-plugin",
+      "sha256": "7b9dd04a5df60bf06f21f015572ec088326fbb84088842e46db402fdbb4e47ff"
     },
     {
       "id": "com.mitmora.locale.zh-tw",
       "name": "繁體中文語言套件",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Complete Traditional Chinese (Taiwan) translation of the Mitmora interface.",
+      "translations": {
+        "zh-TW": {
+          "name": "繁體中文語言套件",
+          "description": "Mitmora 介面的完整繁體中文（台灣）翻譯。"
+        },
+        "zh-CN": {
+          "name": "繁体中文语言包",
+          "description": "Mitmora 界面的完整繁体中文（台湾）翻译。"
+        },
+        "en": {
+          "name": "Traditional Chinese Language Pack",
+          "description": "Complete Traditional Chinese (Taiwan) translation of the Mitmora interface."
+        }
+      },
       "category": "Languages",
       "tags": [
         "locale",
@@ -434,8 +560,8 @@
       "author": "Mitmora",
       "homepage": "https://github.com/nomukii/Mitmora-Plugins/tree/main/source/locale-zh-tw",
       "apiVersion": "^1.0",
-      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-zh-tw-1.0.1.mitmora-plugin",
-      "sha256": "6c8cd7abec7d9c15abe514570785f147f59ac0372721e230634f3718d95fa75b"
+      "downloadUrl": "https://raw.githubusercontent.com/nomukii/Mitmora-Plugins/main/packages/locale-zh-tw-1.0.2.mitmora-plugin",
+      "sha256": "b603441549b1e86aaffe636c25c737cedeef4923ced4b6e522fcbf8bd8f93957"
     }
   ]
 }
